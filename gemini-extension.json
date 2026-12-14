@@ -1,0 +1,10 @@
+{
+  "name": "commentwatchdog",
+  "version": "1.0.0",
+  "description": "Moderate Instagram and Facebook comments, build DM automations and set up AI agents by asking. Hosted MCP server, OAuth sign-in, nothing to install.",
+  "mcpServers": {
+    "commentwatchdog": {
+      "httpUrl": "https://app.commentwatchdog.com/api/mcp"
+    }
+  }
+}
