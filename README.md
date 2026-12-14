@@ -49,7 +49,9 @@ Or install it as a plugin, which adds the server and the skill together (Claude 
 
 ### Cursor
 
-Put this in `~/.cursor/mcp.json`, then choose Connect next to commentwatchdog in Cursor's MCP settings:
+[![Add CommentWatchDog to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=commentwatchdog&config=eyJ1cmwiOiJodHRwczovL2FwcC5jb21tZW50d2F0Y2hkb2cuY29tL2FwaS9tY3AifQ%3D%3D)
+
+Or put this in `~/.cursor/mcp.json`, then choose Connect next to commentwatchdog in Cursor's MCP settings:
 
 ```json
 {
@@ -62,6 +64,8 @@ Put this in `~/.cursor/mcp.json`, then choose Connect next to commentwatchdog in
 ```
 
 ### VS Code
+
+[Install in VS Code](https://insiders.vscode.dev/redirect/mcp/install?name=commentwatchdog&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A%2F%2Fapp.commentwatchdog.com%2Fapi%2Fmcp%22%7D), or run:
 
 ```
 code --add-mcp '{"name":"commentwatchdog","type":"http","url":"https://app.commentwatchdog.com/api/mcp"}'
