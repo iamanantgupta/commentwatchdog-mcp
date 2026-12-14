@@ -8,7 +8,7 @@ Nothing goes live, is sent or is removed without your yes.
 https://app.commentwatchdog.com/api/mcp
 ```
 
-That address is all you need. The server is hosted, so there is nothing to install or run. This repository holds the setup notes and a Gemini CLI manifest, and no application code.
+That address is all you need. The server is hosted, so there is nothing to install or run. This repository holds the setup notes, an agent skill and a Gemini CLI manifest, and no application code.
 
 - **Transport:** Streamable HTTP
 - **Sign-in:** OAuth. You allow the app on a CommentWatchDog page in your browser. No key to copy, no password to share.
@@ -114,6 +114,22 @@ Add this to `~/.config/devin/mcp_config.json` (or `~/.codeium/windsurf/mcp_confi
   }
 }
 ```
+
+### As an agent skill
+
+If your agent uses skills (OpenClaw, Hermes, Goose, OpenCode and others), this repository carries one. It tells the agent when to reach for CommentWatchDog, how to connect, and the rules it must follow.
+
+```
+npx skills add iamanantgupta/commentwatchdog-mcp
+```
+
+Hermes can also take it straight from the site:
+
+```
+hermes skills install well-known:https://commentwatchdog.com/.well-known/skills/commentwatchdog
+```
+
+The skill file is [skills/commentwatchdog/SKILL.md](skills/commentwatchdog/SKILL.md). It is the same file the site serves.
 
 ### Other apps
 
