@@ -1,0 +1,23 @@
+{
+  "name": "commentwatchdog",
+  "displayName": "CommentWatchDog",
+  "version": "1.0.0",
+  "description": "Moderate Instagram and Facebook comments, build comment-to-DM automations and set up AI agents by asking. Connects to CommentWatchDog's hosted MCP server with OAuth sign-in; nothing to install.",
+  "author": {
+    "name": "CommentWatchDog",
+    "email": "support@commentwatchdog.com",
+    "url": "https://commentwatchdog.com"
+  },
+  "homepage": "https://commentwatchdog.com/mcp",
+  "repository": "https://github.com/iamanantgupta/commentwatchdog-mcp",
+  "license": "MIT",
+  "keywords": [
+    "instagram",
+    "facebook",
+    "comments",
+    "moderation",
+    "dm-automation",
+    "social-media"
+  ],
+  "privacyPolicyUrl": "https://commentwatchdog.com/privacy"
+}

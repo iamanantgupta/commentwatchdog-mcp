@@ -8,7 +8,7 @@ Nothing goes live, is sent or is removed without your yes.
 https://app.commentwatchdog.com/api/mcp
 ```
 
-That address is all you need. The server is hosted, so there is nothing to install or run. This repository holds the setup notes, an agent skill and a Gemini CLI manifest, and no application code.
+That address is all you need. The server is hosted, so there is nothing to install or run. This repository holds the setup notes, an agent skill, a Claude plugin and a Gemini CLI manifest, and no application code.
 
 - **Transport:** Streamable HTTP
 - **Sign-in:** OAuth. You allow the app on a CommentWatchDog page in your browser. No key to copy, no password to share.
@@ -40,6 +40,12 @@ claude mcp add --transport http commentwatchdog https://app.commentwatchdog.com/
 ```
 
 Then type `/mcp` in Claude Code, choose commentwatchdog and Authenticate.
+
+Or install it as a plugin, which adds the server and the skill together (Claude Code 2.1.275 or later):
+
+```
+/plugin install commentwatchdog --marketplace iamanantgupta/commentwatchdog-mcp
+```
 
 ### Cursor
 

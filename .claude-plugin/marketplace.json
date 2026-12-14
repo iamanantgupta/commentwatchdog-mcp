@@ -1,0 +1,15 @@
+{
+  "name": "commentwatchdog",
+  "description": "CommentWatchDog's plugin for Claude: its hosted MCP server and the skill that teaches Claude to use it.",
+  "owner": {
+    "name": "CommentWatchDog",
+    "email": "support@commentwatchdog.com"
+  },
+  "plugins": [
+    {
+      "name": "commentwatchdog",
+      "source": "./",
+      "description": "Moderate Instagram and Facebook comments, build comment-to-DM automations and set up AI agents by asking."
+    }
+  ]
+}

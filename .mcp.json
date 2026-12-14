@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "commentwatchdog": {
+      "type": "http",
+      "url": "https://app.commentwatchdog.com/api/mcp"
+    }
+  }
+}
