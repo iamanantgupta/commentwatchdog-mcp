@@ -30,7 +30,7 @@ A new account has no Instagram account or Facebook Page connected. `start_here` 
 
 ## Rules
 
-- Nothing goes live, is paused, is changed while live, is sent to anyone or is removed without the person's yes in the chat. The tool answers with a confirm code; say what it will do, wait for their yes, then call it again with the code and their words.
+- Going live, pausing, changing something that is live, sending to anyone, deleting, blocking and banning wait for the person's yes in the chat. The tool answers with a confirm code; say what it will do, wait for their yes, then call it again with the code. Hiding a comment runs at once and can be undone.
 - Facts, prices and links come from `get_business` or the person's own words. Ask, never invent.
 - Test before going live: `check_flow` for a flow, `test_automation` for a basic automation.
 - Reading, building and testing are free. Comment credits pay for comments read and checked, AI credits for what an AI writes.

@@ -2,7 +2,7 @@
 
 Connect Claude, ChatGPT, Cursor, OpenClaw, Hermes or any other MCP app to your Instagram accounts and Facebook Pages. Then ask in plain words: hide or delete spam comments on your posts and ads, build a comment-to-DM automation, or set up an AI agent that answers comments and DMs.
 
-Nothing goes live, is sent or is removed without your yes.
+Going live, sending and deleting wait for your yes.
 
 ```
 https://app.commentwatchdog.com/api/mcp
@@ -180,6 +180,8 @@ Connecting an AI app costs nothing, on every plan. Building, testing and searchi
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.commentwatchdog) as `com.commentwatchdog/commentwatchdog`
 - [Glama](https://glama.ai/mcp/connectors/com.commentwatchdog/commentwatchdog), where you can browse the server's tools and see its quality score before you connect
+- [Claude's connector directory](https://claude.ai/directory/commentwatchdog), where you connect it to Claude in one click
+- [ClawHub](https://clawhub.ai/iamanantgupta/commentwatchdog), as an agent skill
 
 ## Help
 
