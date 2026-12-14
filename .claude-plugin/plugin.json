@@ -19,5 +19,8 @@
     "dm-automation",
     "social-media"
   ],
-  "privacyPolicyUrl": "https://commentwatchdog.com/privacy"
+  "privacyPolicyUrl": "https://commentwatchdog.com/privacy",
+  "supportUrl": "mailto:support@commentwatchdog.com",
+  "documentationUrl": "https://commentwatchdog.com/mcp",
+  "termsOfServiceUrl": "https://commentwatchdog.com/terms"
 }
