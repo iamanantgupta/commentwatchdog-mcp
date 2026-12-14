@@ -1,6 +1,6 @@
-# CommentWatchDog MCP server
+# CommentWatchDog: MCP server for Instagram and Facebook comments and DMs
 
-Connect Claude, ChatGPT, Cursor or any other MCP app to your Instagram accounts and Facebook Pages. Then ask in plain words: build a DM automation, set up an AI agent, or clear the spam under an ad.
+Connect Claude, ChatGPT, Cursor, OpenClaw, Hermes or any other MCP app to your Instagram accounts and Facebook Pages. Then ask in plain words: hide or delete spam comments on your posts and ads, build a comment-to-DM automation, or set up an AI agent that answers comments and DMs.
 
 Nothing goes live, is sent or is removed without your yes.
 
