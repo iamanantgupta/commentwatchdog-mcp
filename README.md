@@ -206,6 +206,8 @@ Connecting an AI app costs nothing, on every plan. Building, testing and searchi
 
 Write to support@commentwatchdog.com, or open an issue here if a setup step above did not work in your app.
 
+How your data is handled: [Privacy policy](https://commentwatchdog.com/privacy) and [Terms](https://commentwatchdog.com/terms).
+
 ## Licence
 
 The notes and the manifest in this repository are under the MIT licence. CommentWatchDog itself is a hosted service and its code is not here.
