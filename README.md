@@ -98,7 +98,15 @@ codex mcp login commentwatchdog
 
 ### Cline
 
-In Cline, open **MCP Servers**, choose **Configure MCP Servers** and add:
+In the Cline CLI, run:
+
+```
+cline mcp add commentwatchdog https://app.commentwatchdog.com/api/mcp --transport streamableHttp --yes
+```
+
+Then run `cline mcp`, choose **Authorize OAuth**, choose commentwatchdog and allow it on the page that opens.
+
+In Cline for VS Code, Cursor or JetBrains, open **MCP Servers**, then **Configure**, choose **Configure MCP Servers** and add this to the file that opens (Cline's own `cline_mcp_settings.json`, not a file in your project):
 
 ```json
 {
@@ -110,6 +118,10 @@ In Cline, open **MCP Servers**, choose **Configure MCP Servers** and add:
   }
 }
 ```
+
+Then press **Authenticate** next to commentwatchdog and allow it on the page that opens. Until you do, Cline shows the server as waiting for sign-in, which is expected.
+
+If you are an AI agent doing this setup, read [llms-install.md](llms-install.md) first.
 
 ### Windsurf
 
