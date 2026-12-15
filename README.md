@@ -137,6 +137,12 @@ Add this to `~/.config/devin/mcp_config.json` (or `~/.codeium/windsurf/mcp_confi
 }
 ```
 
+### Kiro
+
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=commentwatchdog&config=%7B%22url%22%3A%22https%3A%2F%2Fapp.commentwatchdog.com%2Fapi%2Fmcp%22%7D)
+
+Or add the address above as a remote MCP server in Kiro's MCP settings, then sign in on the page that opens.
+
 ### As an agent skill
 
 If your agent uses skills (OpenClaw, Hermes, Goose, OpenCode and others), this repository carries one. It tells the agent when to reach for CommentWatchDog, how to connect, and the rules it must follow.
@@ -194,6 +200,7 @@ Connecting an AI app costs nothing, on every plan. Building, testing and searchi
 - [Glama](https://glama.ai/mcp/connectors/com.commentwatchdog/commentwatchdog), where you can browse the server's tools and see its quality score before you connect
 - [Claude's connector directory](https://claude.ai/directory/commentwatchdog), where you connect it to Claude in one click
 - [ClawHub](https://clawhub.ai/iamanantgupta/commentwatchdog), as an agent skill
+- [Grok Build Directory](https://grok-build.directory/plugins/commentwatchdog) (the Cursor directory under its new name), where you add it to the editor in one click
 
 ## Help
 
